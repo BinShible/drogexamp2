@@ -1,0 +1,46 @@
+# مجلدات البناء والتجميع (الأهم!)
+build/
+cmake-build-*/
+out/
+*/build/*
+
+# ملفات التجميع المؤقتة
+*.o
+*.obj
+*.exe
+*.out
+*.app
+*.dll
+*.so
+*.dylib
+
+# ملفات نظامية
+.DS_Store
+Thumbs.db
+*.log
+*.cache
+*.pid
+*.lock
+
+# ملفات IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.classpath
+.settings/
+
+# ملفات مؤقتة
+*.tmp
+*.temp
+/coverage/
+*.gcda
+*.gcno
+*.gcov
+
+# ملفات خاصة بقواعد البيانات (إذا وجدت)
+*.db
+*.sqlite
+*.sqlite3
